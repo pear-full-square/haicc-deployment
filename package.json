@@ -6,5 +6,7 @@
   "scripts": {
     "test": "bare ../../node_modules/brittle/cmd.js test/*.test.js"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "status": "unknown",
+  "pending": []
 }
